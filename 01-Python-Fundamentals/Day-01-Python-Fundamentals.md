@@ -323,16 +323,3 @@ Output:
 
 ---
 
-## Day 02 – Upcoming Topics
-
-1. Dictionaries in depth
-2. HashMap concepts
-3. Frequency-counting problems
-4. Two Sum problem
-5. Two beginner coding challenges
-
-**Today's takeaway:**
-
-Lists store multiple values, strings store characters, and dictionaries store key-value pairs.
-
-Consistency and problem-solving are the keys to becoming a strong programmer.
