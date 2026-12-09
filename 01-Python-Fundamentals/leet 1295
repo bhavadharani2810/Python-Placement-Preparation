@@ -1,0 +1,7 @@
+arr=[12,33,1,2345]
+count=0
+for i in arr:
+  digit=len(str(i))
+  if digit%2==0:
+    count=count+1
+print(count)
