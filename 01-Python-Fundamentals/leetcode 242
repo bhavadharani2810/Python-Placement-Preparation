@@ -1,0 +1,11 @@
+arr=[1,2,3,1]
+k=3
+ans=False
+seen={}
+for i in range(len(arr)):
+  if arr[i] in seen:
+    if i-seen[arr[i]]<=k:
+      ans=True
+  seen[arr[i]]=i
+print(ans)
+  
