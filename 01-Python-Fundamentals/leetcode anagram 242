@@ -1,0 +1,22 @@
+s="abb"
+t="abb"
+ans=True
+seen={}
+if len(s)!=len(t):
+  ans=False
+for ch in s:
+  if ch in seen:
+    seen[ch]=seen[ch]+1
+  else:
+    seen[ch]=1
+for ch in t:
+  if ch not in seen:
+    ans=False
+  seen[ch]=seen[ch]-1
+  if seen[ch]<0:
+    ans=False
+print(ans)
+  
+  
+
+  
