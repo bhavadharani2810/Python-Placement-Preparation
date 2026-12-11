@@ -1,0 +1,19 @@
+s="egg"
+t="add"
+seen={}
+seen2={}
+for i in range(len(s)):
+  if s[i] in seen:
+    if seen[s[i]]!=t[i]:
+      print(False)
+  else:
+    seen[s[i]]=t[i]
+  if t[i] in seen2:
+    if seen2[t[i]]!=s[i]:
+      print(False)
+  else:
+    seen2[t[i]]=s[i]
+print(True)
+  
+
+  
