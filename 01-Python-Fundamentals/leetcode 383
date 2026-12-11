@@ -1,0 +1,14 @@
+a="abc"
+b="aabbcc"
+seen={}
+for ch in b:
+  if ch in seen:
+    seen[ch]=seen[ch]+1
+  else:
+    seen[ch]=1
+for ch in a:
+  if ch not in seen or seen[ch]==0:
+    print(False)
+  seen[ch]=seen[ch]-1
+print(True)
+  
