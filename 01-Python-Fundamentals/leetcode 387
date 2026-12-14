@@ -1,0 +1,13 @@
+s="leetcode"
+seen={}
+for i in range(len(s)):
+  if s[i] in seen:
+    seen[s[i]]=seen[s[i]]+1
+  else:
+    seen[s[i]]=1
+for j in range(len(s)):
+  if seen[s[j]]==1:
+    print(j)
+    break
+  else:
+    print(-1)
