@@ -1,0 +1,24 @@
+class TreeNode:
+    def __init__(self,val):
+        self.val=val
+        self.left=None
+        self.right=None
+def findingroot(root,p,q):
+    while root:
+        if p<root.val and q<root.val:
+            root=root.left
+        elif p>root.val and q>root.val:
+            root=root.right
+        else:
+            return root.val
+root=TreeNode(6)
+root.left=TreeNode(2)
+root.right=TreeNode(8)
+root.left.left=TreeNode(0)
+root.left.right=TreeNode(4)
+root.left.right.left=TreeNode(5)
+root.left.right.right=TreeNode(5)
+p=2
+q=4
+result=findingroot(root,p,q)
+print(result)
